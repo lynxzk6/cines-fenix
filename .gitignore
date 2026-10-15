@@ -1,0 +1,13 @@
+node_modules/
+.next/
+out/
+.tools/
+.qa/
+*.tsbuildinfo
+.env*
+!.env.example
+next-env.d.ts
+*.log
+.sites-runtime/
+.sites-checkout/
+*.tar.gz
