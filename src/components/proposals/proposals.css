@@ -104,20 +104,22 @@
 }
 @media(max-width: 800px) {
   .proposal .container,.art-copy { width: calc(100% - 44px); }
-  .proposal .section { padding-block: 65px; }
-  .art-hero { min-height: 760px; }
-  .art-copy { padding-block: 45px 210px; }
-  .art-copy h1 { font-size: clamp(43px,8vw,64px); }
+  .proposal .section { padding-block: 55px; }
+  .art-hero { min-height: 620px; }
+  .art-copy { padding-block: 36px 160px; }
+  .art-copy h1 { font-size: clamp(40px,7.5vw,58px); }
   .art-image { inset: 0; }
   .art-image img { object-position: 65% center; }
   .art-image::after { background: linear-gradient(90deg,#151112eb,#15111250),linear-gradient(0deg,var(--base),transparent 55%); }
   .art-image-caption { display: none; }
-  .art-feature { bottom: 28px; right: 22px; left: 22px; width: auto; }
-  .art-location { padding: 20px 22px; flex-wrap: wrap; font-size: 8px; }
+  .art-feature { bottom: 24px; right: 22px; left: 22px; width: auto; }
+  .art-location { padding: 18px 22px; flex-wrap: wrap; font-size: 8.5px; }
   .art-location > span:nth-child(2) { display: none; }
-  .proposal .schedule-section { padding-block: 60px; }
+  .proposal .schedule-section { padding-block: 50px; }
   .proposal .movie-card h3 { font-size: 19px; }
   .proposal .screening-row { gap: 16px; }
+  .proposal .search-field input { font-size: 16px; min-height: 38px; }
+  .proposal .genre-filter { font-size: 13px; min-height: 38px; padding-inline: 14px; }
   .proposal-footer { padding-inline: 22px; }
   .comparison-label { display: none; }
   .comparison-bar { padding: 6px 8px; gap: 0; }
@@ -129,12 +131,18 @@
   .proposal-header { padding: 10px 18px; gap: 10px; }
   .proposal-notice { justify-content: center; padding: 9px 12px; font-size: 8px; }
   .proposal-notice > span { display: none; }
-  .proposal .section-heading h2 { font-size: 30px; }
-  .proposal .section-heading { gap: 14px; }
-  .proposal .movie-grid { gap: 25px 16px; }
-  .proposal .date-button { width: 65px; }
-  .art-actions { gap: 20px; }
-  .art-actions .button { padding-inline: 18px; }
+  .art-hero { min-height: 520px; }
+  .art-copy { padding-block: 24px 135px; }
+  .art-copy h1 { font-size: clamp(33px,8.5vw,44px); line-height: 1.08; }
+  .art-description { font-size: 13px; line-height: 1.4; margin-top: 10px; }
+  .art-feature { bottom: 16px; left: 16px; right: 16px; padding: 10px 14px; }
+  .art-feature strong { font-size: 15px; }
+  .proposal .section-heading h2 { font-size: 28px; }
+  .proposal .section-heading { gap: 12px; }
+  .proposal .movie-grid { gap: 24px 16px; }
+  .proposal .date-button { width: 68px; min-height: 44px; }
+  .art-actions { gap: 16px; }
+  .art-actions .button { padding-inline: 18px; min-height: 44px; }
   .proposal-footer { grid-template-columns: 1fr; }
   .proposal .dialog-content { padding-inline: 22px; }
 }
@@ -191,12 +199,12 @@
   .proposal-inmersiva .poster-link { min-height: 280px; }
 }
 @media(max-width: 800px) {
-  .proposal-inmersiva .art-hero { margin: 0; padding-bottom: 0; min-height: 900px; }
-  .proposal-inmersiva .art-copy { padding: 35px 22px 0; }
-  .proposal-inmersiva .art-copy h1 { font-size: clamp(57px,11vw,86px); }
-  .proposal-inmersiva .art-image { inset: 480px 22px 25px; border-radius: 70px 8px 8px 8px; }
+  .proposal-inmersiva .art-hero { margin: 0; padding-bottom: 0; min-height: 720px; }
+  .proposal-inmersiva .art-copy { padding: 30px 22px 0; }
+  .proposal-inmersiva .art-copy h1 { font-size: clamp(48px,10vw,74px); }
+  .proposal-inmersiva .art-image { inset: 390px 22px 25px; border-radius: 50px 8px 8px 8px; }
   .proposal-inmersiva .art-image img { object-position: center; }
-  .proposal-inmersiva .art-feature { left: 38px; right: 38px; bottom: 42px; width: auto; }
+  .proposal-inmersiva .art-feature { left: 32px; right: 32px; bottom: 34px; width: auto; }
   .proposal-inmersiva .art-location { margin-inline: 22px; }
   .proposal-inmersiva .movie-grid { grid-template-columns: 1fr; }
   .proposal-inmersiva .movie-card { grid-template-columns: 40% 1fr; }
@@ -204,8 +212,15 @@
   .proposal-inmersiva .movie-card h3 { font-size: 23px; }
   .proposal-inmersiva .screening-list { grid-template-columns: 1fr; }
   .proposal-inmersiva .catalog-toolbar { padding: 10px; }
-  .proposal-inmersiva .genre-filter { font-size: 10px; padding-inline: 12px; }
+  .proposal-inmersiva .genre-filter { font-size: 13px; min-height: 38px; padding-inline: 14px; }
   .proposal-inmersiva .search-field { margin-top: 8px; }
+}
+@media(max-width: 500px) {
+  .proposal-inmersiva .art-hero { min-height: 610px; }
+  .proposal-inmersiva .art-copy { padding: 20px 18px 0; }
+  .proposal-inmersiva .art-copy h1 { font-size: clamp(38px,10.5vw,52px); }
+  .proposal-inmersiva .art-image { inset: 325px 18px 18px; border-radius: 36px 8px 8px 8px; }
+  .proposal-inmersiva .art-feature { left: 24px; right: 24px; bottom: 26px; }
 }
 /* C — warm paper, a restrained red accent, editorial spacing and fine rules. */
 .proposal-minimalista { --base: #fff9ef; --surface: #f0e9de; --ink: #231f20; --gold: #b50926; --muted: #655d58; --line: #231f202b; --heading: var(--font-inter), sans-serif; color-scheme: light; }
