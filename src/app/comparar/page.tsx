@@ -3,7 +3,7 @@
 import { useRef, useState } from "react";
 import { ExternalLink } from "lucide-react";
 
-const versions = [{ id: "original", label: "Original", color: "#BEA780" }, { id: "premium", label: "A · Premium", color: "#C79A52" }, { id: "inmersiva", label: "B · Inmersiva", color: "#B50926" }, { id: "minimalista", label: "C · Minimalista", color: "#fff9ef" }];
+const versions = [{ id: "original", label: "Original", color: "#BEA780" }, { id: "premium", label: "A · Premium", color: "#B50926" }, { id: "inmersiva", label: "B · Inmersiva", color: "#6F1730" }, { id: "minimalista", label: "C · Minimalista", color: "#fff9ef" }];
 export default function Compare() {
   const [version, setVersion] = useState("original");
   const [source, setSource] = useState("/");

@@ -2,7 +2,7 @@
 @font-face { font-family: 'Fenix Editorial'; src: url('/brand/identidad-A-v1/fuentes/LibreBaskerville-Italic-VF.ttf') format('truetype'); font-weight: 400 700; font-style: italic; font-display: swap; }
 
 /* All design rules are scoped. The original stylesheet and visual tokens remain intact. */
-.proposal { --paper: #fff9ef; --ink: #fff9ef; --surface: #211b1b; --base: #151112; --brand-red: #b50926; --brand-wine: #6f1730; --brand-ivory: #fff9ef; --muted: #d9d1c5; --line: #fff9ef26; --heading: 'Fenix Editorial', Georgia, serif; background: var(--base); color: var(--ink); min-height: 100svh; }
+.proposal { --paper: #fff9ef; --ink: #fff9ef; --surface: #181617; --base: #0e0d0f; --brand-red: #b50926; --brand-wine: #6f1730; --brand-ivory: #fff9ef; --muted: #d9d1c5; --line: #fff9ef26; --heading: 'Fenix Editorial', Georgia, serif; background: var(--base); color: var(--ink); min-height: 100svh; }
 .proposal .eyebrow { color: var(--muted); font-size: 10px; font-weight: 600; letter-spacing: .2em; }
 .proposal h1,.proposal h2,.proposal h3 { font-family: var(--heading); }
 .proposal :is(.movie-card,.screening-movie,.upcoming-content,.empty-state,.address-block) h3 { font-family: var(--heading); }
@@ -12,12 +12,23 @@
 .proposal .button-gold { background: var(--brand-red); color: var(--brand-ivory); }
 .proposal .button-gold:hover { background: var(--brand-wine); color: var(--brand-ivory); }
 .proposal .button-outline { color: var(--ink); border-color: var(--line); }
+.proposal .button-outline:hover { border-color: var(--brand-red); color: var(--brand-ivory); }
 .proposal .section { padding-block: 100px; }
 .proposal .section-heading h2 { font-size: clamp(30px, 3.1vw, 46px); line-height: 1.3; }
 .proposal .heading-dot { display: none; }
 .proposal .section-side-note,.proposal .movie-language,.proposal .screening-format,.proposal .schedule-notice { color: var(--muted); }
+.proposal .search-field { border-color: var(--line); }
 .proposal .search-field input { color: var(--ink); }
+.proposal .genre-filter { color: var(--muted); border-bottom: 2px solid transparent; }
+.proposal .genre-filter.selected { color: var(--brand-ivory); border-bottom-color: var(--brand-red); font-weight: 600; }
+.proposal .genre-filter:hover { color: var(--brand-ivory); }
+.proposal .genre-filter > span { background: #ffffff18; color: var(--brand-ivory); }
 .proposal .movie-card h3 { font-size: 23px; line-height: 1.4; }
+.proposal .poster-link { background: #181617; }
+.proposal .card-action { color: var(--brand-ivory); border-color: var(--line); }
+.proposal .card-action:hover { color: var(--brand-red); background: transparent; }
+.proposal .text-link { color: var(--brand-ivory); }
+.proposal .text-link:hover { color: var(--brand-red); }
 .proposal .movie-select select { color: var(--ink); background: var(--surface); border-color: var(--line); }
 .proposal .schedule-section { background: var(--surface); padding-block: 80px; }
 .proposal .date-button { border-color: var(--line); color: var(--ink); width: 76px; height: 94px; }
@@ -58,7 +69,7 @@
 .art-hero { position: relative; min-height: 690px; isolation: isolate; overflow: hidden; }
 .art-image { position: absolute; inset: 0 0 0 25%; z-index: -2; }
 .art-image img { object-fit: cover; object-position: 65% center; }
-.art-image::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg,var(--base),#15111240 55%,#15111205),linear-gradient(0deg,var(--base),transparent 35%); }
+.art-image::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg,var(--base),#0e0d0f50 55%,#0e0d0f05),linear-gradient(0deg,var(--base),transparent 35%); }
 .art-image-caption { position: absolute; right: 40px; top: 32px; z-index: 1; color: #fff9ef; font-size: 9px; letter-spacing: .15em; }
 .art-copy { width: min(1320px,calc(100% - 112px)); margin-inline: auto; padding-block: 60px 120px; }
 .art-copy h1 { font-size: clamp(46px,5.2vw,76px); line-height: 1.16; letter-spacing: -.055em; margin-block: 22px; }
@@ -70,14 +81,14 @@
 .art-feature > span { font-size: 9px; letter-spacing: .16em; }
 .art-feature > a { display: flex; align-items: center; justify-content: space-between; gap: 20px; margin-block: 14px; }
 .art-feature strong { font-family: var(--heading); font-weight: 400; font-size: 24px; }
-.art-feature p { font-size: 11px; color: #eee3d0; }
+.art-feature p { font-size: 11px; color: var(--muted); }
 .art-feature p span { margin-inline: 5px; }
 .art-location { display: flex; justify-content: space-between; gap: 20px; align-items: center; padding: 24px 4%; border-block: 1px solid var(--line); color: var(--muted); font-size: 9px; letter-spacing: .1em; }
 .art-location > span:nth-child(2) { font-family: var(--heading); font-size: 17px; letter-spacing: -.03em; }
 .proposal-premium .poster-link { border: 1px solid #ffffff18; padding: 5px; }
 .proposal-premium .movie-card-info { padding-top: 22px; }
 .proposal-premium .card-action { margin-top: 23px; }
-.proposal-premium .promotions-section { background: #301820; }
+.proposal-premium .promotions-section { background: #1a1416; border: 1px solid var(--line); }
 .proposal-premium .decorative-ticket { background: #6f1730; color: #fff9ef; border: 1px solid #ffffff25; box-shadow: 0 16px 36px #00000060; }
 .proposal-premium .decorative-ticket span, .proposal-premium .decorative-ticket small { color: #d9d1c5; }
 .proposal-premium .decorative-ticket strong { color: #fff9ef; }
@@ -113,7 +124,7 @@
   .art-copy h1 { font-size: clamp(40px,7.5vw,58px); }
   .art-image { inset: 0; }
   .art-image img { object-position: 65% center; }
-  .art-image::after { background: linear-gradient(90deg,#151112eb,#15111250),linear-gradient(0deg,var(--base),transparent 55%); }
+  .art-image::after { background: linear-gradient(90deg,#0e0d0feb,#0e0d0f50),linear-gradient(0deg,var(--base),transparent 55%); }
   .art-image-caption { display: none; }
   .art-feature { bottom: 24px; right: 22px; left: 22px; width: auto; }
   .art-location { padding: 18px 22px; flex-wrap: wrap; font-size: 8.5px; }
@@ -335,17 +346,18 @@
 .proposal .button-gold { background: var(--brand-red); color: var(--brand-ivory); }
 .proposal .button-gold:hover { background: var(--brand-wine); color: var(--brand-ivory); }
 .proposal-premium .date-button.selected,
+.proposal-premium .genre-filter.selected,
 .proposal-inmersiva .date-button.selected,
 .proposal-inmersiva .genre-filter.selected { background: var(--brand-red); color: var(--brand-ivory); border-color: var(--brand-red); }
 .proposal-inmersiva .proposal-notice { border-top-color: var(--brand-red); }
-.proposal-inmersiva .art-copy h1 span { color: var(--brand-ivory); background: var(--brand-red); padding-inline: .07em; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.proposal-inmersiva .art-copy h1 span { color: var(--brand-ivory); background: var(--brand-red); padding-inline: .16em; padding-block: .04em; border-radius: 4px; display: inline-block; }
 .proposal-inmersiva .decorative-ticket { background: var(--brand-red); color: var(--brand-ivory); }
 .proposal-inmersiva .genre-filter.selected > span { background: var(--brand-wine); color: var(--brand-ivory); }
-.proposal-premium .promotions-section { background: #351c25; }
+.proposal-premium .promotions-section { background: #161314; border: 1px solid var(--line); }
 .proposal-premium .time-button:hover,
 .proposal-inmersiva .time-button:hover { background: var(--brand-red); color: var(--brand-ivory); border-color: var(--brand-red); }
 .proposal-minimalista[data-color-mode="dark"] .art-copy h1 em { color: var(--brand-ivory); text-decoration: underline; text-decoration-color: var(--brand-red); text-decoration-thickness: 3px; text-underline-offset: .15em; }
-.proposal-minimalista[data-color-mode="dark"] .date-button.selected { background: var(--brand-red); color: var(--brand-ivory); border-color: var(--gold); }
+.proposal-minimalista[data-color-mode="dark"] .date-button.selected { background: var(--brand-red); color: var(--brand-ivory); border-color: var(--brand-red); }
 .proposal-minimalista .time-button:hover { background: var(--brand-red); color: var(--brand-ivory); border-color: var(--brand-red); }
 .proposal ::selection { background: var(--brand-red); color: var(--brand-ivory); }
 @media(prefers-reduced-motion: reduce) { .proposal *, .proposal *::before, .proposal *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
