@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "@/components/proposals/variant-link";
-import { ArrowRight, ArrowUpRight, MapPin, Ticket, Sparkles } from "lucide-react";
+import { ArrowRight, ArrowUpRight, MapPin, Ticket } from "lucide-react";
 import { upcomingMovies } from "@/data/movies";
 import { cinema } from "@/data/cinema";
 
@@ -17,7 +17,7 @@ export function Upcoming() {
 
 export function Promotions() {
   return <section className="container promotions-section" id="promociones" aria-labelledby="promotions-title">
-    <div className="promotion-visual" aria-hidden="true"><div className="decorative-ticket"><span>CINES FÉNIX</span><Sparkles size={37} strokeWidth={1} /><strong>El mejor<br />plan.</strong><div className="ticket-perforation" /><small>UNA INVITACIÓN A DESCONECTAR</small></div><span className="ticket-orbit orbit-one" /><span className="ticket-orbit orbit-two" /></div>
+    <div className="promotion-visual" aria-hidden="true"><div className="decorative-ticket"><span>CINES FÉNIX</span><Image src="/brand/identidad-A-v1/svg/fenix-isotipo-blanco.svg" alt="" width={38} height={46} className="ticket-symbol" style={{ margin: "14px auto 10px", display: "block" }} /><strong>El mejor<br />plan.</strong><div className="ticket-perforation" /><small>UNA INVITACIÓN A DESCONECTAR</small></div><span className="ticket-orbit orbit-one" /><span className="ticket-orbit orbit-two" /></div>
     <div className="promotion-content"><p className="eyebrow">MÁS MOTIVOS PARA VENIR</p><h2 id="promotions-title">El cine se disfruta<br />más cuando se comparte.</h2><p>Una salida con amigos, una cita o ese momento para vos. Consultá los beneficios disponibles y encontrá tu próxima excusa para venir.</p><a className="text-link" href={cinema.officialUrl} target="_blank" rel="noopener noreferrer">Consultar promociones oficiales <ArrowUpRight size={18} /><span className="sr-only">, abre otra pestaña</span></a><p className="promotion-note">No hay promociones ni precios confirmados en este prototipo.</p></div>
   </section>;
 }
