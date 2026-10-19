@@ -1,0 +1,36 @@
+{
+  "brand": "Cines Fénix",
+  "version": "1.0",
+  "palette": {
+    "primary": {
+      "red": "#B50926",
+      "ivory": "#FFF9EF",
+      "ink": "#231F20"
+    },
+    "secondary": {
+      "wine": "#6F1730",
+      "gold": "#C79A52",
+      "stone": "#D9D1C5"
+    }
+  },
+  "fonts": {
+    "wordmark": "Libre Baskerville 700 italic",
+    "descriptor": "Libre Baskerville 600",
+    "body": "Inter 400",
+    "labels": "Inter 600"
+  },
+  "minimum_width_px": {
+    "principal": 220,
+    "horizontal": 240,
+    "compacto": 192,
+    "isotipo": 48,
+    "micro": 16
+  },
+  "minimum_width_mm": {
+    "principal": 50,
+    "horizontal": 50,
+    "compacto": 40,
+    "isotipo": 10
+  },
+  "clearspace": "one quarter of visible bucket body width, measured from visible artwork bounds"
+}

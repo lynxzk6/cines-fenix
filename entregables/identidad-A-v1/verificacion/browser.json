@@ -1,0 +1,93 @@
+{
+  "pages": 8,
+  "images": [
+    {
+      "src": "../svg/fenix-horizontal-color.svg",
+      "loaded": true
+    },
+    {
+      "src": "../svg/fenix-principal-color.svg",
+      "loaded": true
+    },
+    {
+      "src": "../svg/fenix-horizontal-color.svg",
+      "loaded": true
+    },
+    {
+      "src": "../svg/fenix-compacto-color.svg",
+      "loaded": true
+    },
+    {
+      "src": "../svg/fenix-isotipo-color.svg",
+      "loaded": true
+    },
+    {
+      "src": "../svg/fenix-horizontal-color.svg",
+      "loaded": true
+    },
+    {
+      "src": "../favicon/favicon.svg",
+      "loaded": true
+    },
+    {
+      "src": "../favicon/favicon.svg",
+      "loaded": true
+    },
+    {
+      "src": "../favicon/favicon.svg",
+      "loaded": true
+    },
+    {
+      "src": "../svg/fenix-horizontal-color.svg",
+      "loaded": true
+    },
+    {
+      "src": "../svg/fenix-compacto-blanco.svg",
+      "loaded": true
+    }
+  ],
+  "overflow": [
+    {
+      "id": "p1",
+      "scroll": 794,
+      "height": 794
+    },
+    {
+      "id": "p2",
+      "scroll": 794,
+      "height": 794
+    },
+    {
+      "id": "p3",
+      "scroll": 794,
+      "height": 794
+    },
+    {
+      "id": "p4",
+      "scroll": 794,
+      "height": 794
+    },
+    {
+      "id": "p5",
+      "scroll": 794,
+      "height": 794
+    },
+    {
+      "id": "p6",
+      "scroll": 794,
+      "height": 794
+    },
+    {
+      "id": "p7",
+      "scroll": 794,
+      "height": 794
+    },
+    {
+      "id": "p8",
+      "scroll": 794,
+      "height": 794
+    }
+  ],
+  "fonts": true,
+  "errors": []
+}

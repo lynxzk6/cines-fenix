@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/proposals/variant-link";
 import { ArrowRight, ArrowUpRight, MapPin, Ticket, Sparkles } from "lucide-react";
 import { upcomingMovies } from "@/data/movies";
 import { cinema } from "@/data/cinema";

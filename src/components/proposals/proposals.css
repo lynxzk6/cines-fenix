@@ -1,0 +1,331 @@
+@font-face { font-family: 'Fenix Editorial'; src: url('/brand/identidad-A-v1/fuentes/LibreBaskerville-VF.ttf') format('truetype'); font-weight: 400 700; font-display: swap; }
+@font-face { font-family: 'Fenix Editorial'; src: url('/brand/identidad-A-v1/fuentes/LibreBaskerville-Italic-VF.ttf') format('truetype'); font-weight: 400 700; font-style: italic; font-display: swap; }
+
+/* All design rules are scoped. The original stylesheet and visual tokens remain intact. */
+.proposal { --paper: #fff9ef; --ink: #fff9ef; --surface: #211b1b; --base: #151112; --gold: #c79a52; --muted: #b9afa7; --line: #fff9ef26; --heading: 'Fenix Editorial', Georgia, serif; background: var(--base); color: var(--ink); min-height: 100svh; }
+.proposal h1,.proposal h2,.proposal h3 { font-family: var(--heading); }
+.proposal :is(.movie-card,.screening-movie,.upcoming-content,.empty-state,.address-block) h3 { font-family: var(--heading); }
+.proposal .container { width: min(1320px, calc(100% - 112px)); }
+.proposal :focus-visible { outline-color: var(--gold); }
+.proposal .button { min-height: 48px; border-radius: 0; }
+.proposal .button-gold { background: var(--gold); color: #171510; }
+.proposal .button-gold:hover { background: var(--ink); color: var(--base); }
+.proposal .button-outline { color: var(--ink); border-color: var(--line); }
+.proposal .section { padding-block: 100px; }
+.proposal .section-heading h2 { font-size: clamp(30px, 3.1vw, 46px); line-height: 1.3; }
+.proposal .heading-dot { display: none; }
+.proposal .section-side-note,.proposal .movie-language,.proposal .screening-format,.proposal .schedule-notice { color: var(--muted); }
+.proposal .search-field input { color: var(--ink); }
+.proposal .movie-card h3 { font-size: 23px; line-height: 1.4; }
+.proposal .movie-select select { color: var(--ink); background: var(--surface); border-color: var(--line); }
+.proposal .schedule-section { background: var(--surface); padding-block: 80px; }
+.proposal .date-button { border-color: var(--line); color: var(--ink); width: 76px; height: 94px; }
+.proposal .date-button strong { font-family: var(--heading); font-size: 26px; }
+.proposal .date-button.selected { background: var(--gold); color: #171510; }
+.proposal .screening-movie h3 { font-size: 19px; }
+.proposal .time-button { border-color: var(--gold); color: var(--gold); }
+.proposal .time-button:hover { background: var(--gold); color: #171510; }
+.proposal .poster-label,.proposal .poster-arrow,.proposal .poster-hover,.proposal .upcoming-card { color: #fff9ef; }
+.proposal .screening-row { padding-block: 24px; }
+.proposal .promotions-section { background: var(--surface); border-color: var(--line); }
+.proposal .promotion-content h2 { font-size: clamp(26px, 2.6vw, 37px); line-height: 1.5; }
+.proposal .promotion-content > p:not(.eyebrow),.proposal .cinema-intro > p:not(.eyebrow),.proposal .cinema-details,.proposal .film-description > p,.proposal .film-facts dd,.proposal .film-meta { color: var(--muted); }
+.proposal .cinema-intro h2 { font-size: clamp(35px,4vw,54px); line-height: 1.3; }
+.proposal .upcoming-content h3 { font-size: clamp(24px,2.5vw,36px); }
+.proposal .booking-dialog { background: var(--surface); color: var(--ink); border-color: var(--line); }
+.proposal .booking-summary p,.proposal .booking-notice { color: var(--muted); }
+.proposal .booking-notice strong { color: var(--gold); }
+.proposal .dialog-content h2 { font-size: 30px; }
+.proposal .detail-hero { color: #fff9ef; }
+.proposal .detail-hero h1 { font-size: clamp(42px,6vw,80px); }
+.proposal .film-description h2 { font-size: 30px; }
+.proposal .address-block address,.proposal .contact-block p:not(.eyebrow) { color: var(--muted); }
+.proposal .address-block h3,.proposal .booking-summary strong { font-family: var(--heading); }
+.proposal .prototype-page > p:not(.eyebrow) { color: var(--muted); }
+.proposal .prototype-page .back-link { color: var(--gold); }
+.proposal-footer nav a { min-height: 44px; }
+.proposal-notice { display: flex; justify-content: space-between; padding: 12px 4%; border-bottom: 1px solid var(--line); color: var(--muted); font-size: 9px; letter-spacing: .12em; }
+.proposal-notice span { letter-spacing: .04em; }
+.proposal-header { display: flex; align-items: center; justify-content: space-between; gap: 30px; padding: 12px 4%; background: var(--base); border-bottom: 1px solid var(--line); position: relative; z-index: 20; }
+.proposal-brand { display: block; flex: 0 0 240px; padding-block: 5px; }
+.proposal-logo { width: 240px; height: auto; display: block; }
+.proposal-nav { display: flex; align-items: center; gap: clamp(18px,2vw,34px); font-size: 11px; }
+.proposal-nav > a:not(.button) { padding-block: 16px; }
+.proposal-nav > a:hover { color: var(--gold); }
+.proposal-nav .button { font-size: 11px; padding-inline: 20px; }
+.proposal .proposal-menu { display: none; }
+.art-hero { position: relative; min-height: 690px; isolation: isolate; overflow: hidden; }
+.art-image { position: absolute; inset: 0 0 0 25%; z-index: -2; }
+.art-image img { object-fit: cover; object-position: 65% center; }
+.art-image::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg,var(--base),#15111240 55%,#15111205),linear-gradient(0deg,var(--base),transparent 35%); }
+.art-image-caption { position: absolute; right: 40px; top: 32px; z-index: 1; color: #fff9ef; font-size: 9px; letter-spacing: .15em; }
+.art-copy { width: min(1320px,calc(100% - 112px)); margin-inline: auto; padding-block: 60px 120px; }
+.art-copy h1 { font-size: clamp(46px,5.2vw,76px); line-height: 1.16; letter-spacing: -.055em; margin-block: 22px; }
+.art-copy h1 em { font-weight: 400; color: var(--gold); }
+.art-description { max-width: 345px; color: var(--muted); font-size: 13px; line-height: 1.85; }
+.art-actions { display: flex; align-items: center; gap: 28px; margin-top: 28px; }
+.art-detail { display: inline-flex; align-items: center; gap: 10px; font-size: 12px; padding-block: 12px; border-bottom: 1px solid var(--line); }
+.art-feature { position: absolute; right: 5%; bottom: 44px; width: 330px; padding: 24px 0; border-block: 1px solid #fff9ef60; color: #fff9ef; }
+.art-feature > span { font-size: 9px; letter-spacing: .16em; }
+.art-feature > a { display: flex; align-items: center; justify-content: space-between; gap: 20px; margin-block: 14px; }
+.art-feature strong { font-family: var(--heading); font-weight: 400; font-size: 24px; }
+.art-feature p { font-size: 11px; color: #eee3d0; }
+.art-feature p span { margin-inline: 5px; }
+.art-location { display: flex; justify-content: space-between; gap: 20px; align-items: center; padding: 24px 4%; border-block: 1px solid var(--line); color: var(--muted); font-size: 9px; letter-spacing: .1em; }
+.art-location > span:nth-child(2) { font-family: var(--heading); font-size: 17px; letter-spacing: -.03em; }
+.proposal-premium .poster-link { border: 1px solid #c79a5240; padding: 5px; }
+.proposal-premium .movie-card-info { padding-top: 22px; }
+.proposal-premium .card-action { margin-top: 23px; }
+.proposal-premium .promotions-section { background: #301820; }
+.proposal-premium .decorative-ticket { background: #c79a52; color: #231f20; }
+.proposal-footer { border-top: 1px solid var(--line); padding: 60px 4% 30px; display: grid; grid-template-columns: 1fr 1fr; gap: 45px; }
+.proposal-footer p { font-family: var(--heading); margin-top: 20px; font-size: 19px; }
+.proposal-footer nav { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 12px; font-size: 12px; }
+.proposal-footer nav a { display: flex; align-items: center; gap: 18px; min-height: 32px; }
+.proposal-footer small { grid-column: 1/-1; border-top: 1px solid var(--line); padding-top: 25px; color: var(--muted); line-height: 1.8; }
+.comparison { height: 100dvh; display: flex; flex-direction: column; background: #181818; }
+.comparison-bar { display: flex; align-items: center; justify-content: space-between; padding: 10px 22px; gap: 15px; border-bottom: 1px solid #ffffff30; color: #fff9ef; }
+.comparison-label { font-size: 15px; letter-spacing: .15em; }
+.comparison-label span { font-size: 8px; color: #bbb; display: block; margin-top: 3px; }
+.comparison-options { display: flex; gap: 5px; }
+.comparison-options button { display: flex; align-items: center; gap: 8px; border: 1px solid transparent; background: transparent; border-radius: 5px; font-size: 11px; padding: 12px 16px; min-height: 44px; }
+.comparison-options button[aria-pressed=true] { background: #ffffff12; border-color: #ffffff40; }
+.comparison-options i { width: 7px; height: 7px; border-radius: 50%; }
+.comparison-bar > a { padding: 13px; }
+.comparison iframe { flex: 1; width: 100%; min-height: 0; border: 0; background: #111; }
+@media(min-width: 1600px) { .art-copy { padding-top: 85px; } .art-hero { min-height: 780px; } }
+@media(max-width: 1100px) {
+  .proposal-header { padding-inline: 30px; }
+  .proposal .proposal-menu { display: flex; }
+  .proposal-nav { display: none; position: absolute; top: 100%; inset-inline: 0; padding: 24px 30px; background: var(--base); border-bottom: 1px solid var(--line); }
+  .proposal-nav.is-open { display: flex; align-items: stretch; flex-direction: column; gap: 6px; }
+  .proposal-nav > a:not(.button) { border-bottom: 1px solid var(--line); }
+  .art-feature { width: 280px; }
+}
+@media(max-width: 800px) {
+  .proposal .container,.art-copy { width: calc(100% - 44px); }
+  .proposal .section { padding-block: 65px; }
+  .art-hero { min-height: 760px; }
+  .art-copy { padding-block: 45px 210px; }
+  .art-copy h1 { font-size: clamp(43px,8vw,64px); }
+  .art-image { inset: 0; }
+  .art-image img { object-position: 65% center; }
+  .art-image::after { background: linear-gradient(90deg,#151112eb,#15111250),linear-gradient(0deg,var(--base),transparent 55%); }
+  .art-image-caption { display: none; }
+  .art-feature { bottom: 28px; right: 22px; left: 22px; width: auto; }
+  .art-location { padding: 20px 22px; flex-wrap: wrap; font-size: 8px; }
+  .art-location > span:nth-child(2) { display: none; }
+  .proposal .schedule-section { padding-block: 60px; }
+  .proposal .movie-card h3 { font-size: 19px; }
+  .proposal .screening-row { gap: 16px; }
+  .proposal-footer { padding-inline: 22px; }
+  .comparison-label { display: none; }
+  .comparison-bar { padding: 6px 8px; gap: 0; }
+  .comparison-options { flex: 1; justify-content: space-between; gap: 0; }
+  .comparison-options button { font-size: 10px; padding: 10px 7px; gap: 5px; }
+  .comparison-bar > a { padding: 8px; }
+}
+@media(max-width: 500px) {
+  .proposal-header { padding: 10px 18px; gap: 10px; }
+  .proposal-notice { justify-content: center; padding: 9px 12px; font-size: 8px; }
+  .proposal-notice > span { display: none; }
+  .proposal .section-heading h2 { font-size: 30px; }
+  .proposal .section-heading { gap: 14px; }
+  .proposal .movie-grid { gap: 25px 16px; }
+  .proposal .date-button { width: 65px; }
+  .art-actions { gap: 20px; }
+  .art-actions .button { padding-inline: 18px; }
+  .proposal-footer { grid-template-columns: 1fr; }
+  .proposal .dialog-content { padding-inline: 22px; }
+}
+/* B — an expressive typographic grid, cut-out image and compact film panels. */
+.proposal-inmersiva { --base: #191718; --surface: #231f20; --gold: #c79a52; --muted: #d9d1c5; --ink: #fff9ef; --line: #fff9ef29; --heading: var(--font-inter), sans-serif; }
+.proposal-inmersiva .proposal-notice { border-top: 3px solid var(--gold); }
+.proposal-inmersiva .button { border-radius: 30px; font-weight: 650; }
+.proposal-inmersiva .art-hero { margin: 28px 4% 0; min-height: 650px; overflow: visible; }
+.proposal-inmersiva .art-image { inset: 18px 0 28px 42%; border-radius: 140px 12px 12px 12px; overflow: hidden; }
+.proposal-inmersiva .art-image::after { background: linear-gradient(0deg,#231f20b3,transparent 50%); }
+.proposal-inmersiva .art-copy { width: 100%; padding-top: 36px; position: relative; z-index: 1; }
+.proposal-inmersiva .art-copy h1 { font-size: clamp(56px,7.7vw,112px); line-height: .96; font-weight: 850; letter-spacing: -.075em; margin-block: 26px; }
+.proposal-inmersiva .art-copy h1 span { color: var(--gold); }
+.proposal-inmersiva .art-description { max-width: 310px; }
+.proposal-inmersiva .art-feature { right: 32px; bottom: 58px; padding: 20px; width: 340px; border: 0; background: #231f20ed; border-radius: 12px; }
+.proposal-inmersiva .art-feature strong { font-weight: 700; font-size: 23px; }
+.proposal-inmersiva .art-location { margin: 0 4%; padding-inline: 0; }
+.proposal-inmersiva .art-location > span:nth-child(2) { font-size: 13px; font-weight: 600; }
+.proposal-inmersiva .section-heading h2 { font-weight: 750; letter-spacing: -.06em; font-size: clamp(35px,4.2vw,60px); }
+.proposal-inmersiva .catalog-toolbar { background: var(--surface); padding: 10px 16px; border: 1px solid var(--line); border-radius: 14px; }
+.proposal-inmersiva .genre-filters { gap: 8px; }
+.proposal-inmersiva .genre-filter { border: 0; border-radius: 25px; padding: 12px 18px; margin: 0; min-height: 44px; }
+.proposal-inmersiva .genre-filter.selected { background: var(--gold); color: #231f20; }
+.proposal-inmersiva .search-field { margin: 0; }
+.proposal-inmersiva .movie-grid { grid-template-columns: 1fr 1fr; gap: 20px; }
+.proposal-inmersiva .movie-card { display: grid; grid-template-columns: 44% 1fr; background: var(--surface); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; transition: border-color .2s,transform .2s; }
+.proposal-inmersiva .movie-card:hover { border-color: var(--gold); transform: translateY(-3px); }
+.proposal-inmersiva .poster-link { border-radius: 0; width: 100%; aspect-ratio: auto; height: 100%; min-height: 300px; background: #231f20; }
+.proposal-inmersiva .poster-image { object-fit: contain; }
+.proposal-inmersiva .movie-card-info { display: flex; flex-direction: column; justify-content: center; padding: 26px; min-width: 0; }
+.proposal-inmersiva .movie-card h3 { font-weight: 700; font-size: clamp(20px,2vw,27px); letter-spacing: -.04em; margin-block: 10px; }
+.proposal-inmersiva .card-action { border: 0; margin-top: 20px; padding: 10px 0; font-weight: 600; }
+.proposal-inmersiva .screening-list { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.proposal-inmersiva .screening-row { display: grid; grid-template-columns: 1fr; gap: 17px; border: 1px solid var(--line); padding: 24px; border-radius: 14px; background: var(--base); }
+.proposal-inmersiva .screening-movie h3 { font-weight: 650; }
+.proposal-inmersiva .screening-format,.proposal-inmersiva .screening-times { margin: 0; grid-column: auto; grid-row: auto; }
+.proposal-inmersiva .time-button { border-radius: 7px; flex: 1; justify-content: space-between; }
+.proposal-inmersiva .date-button { border-radius: 10px; }
+.proposal-inmersiva .date-button strong { font-weight: 750; }
+.proposal-inmersiva .screening-list .empty-state { grid-column: 1/-1; }
+.proposal-inmersiva .upcoming-card { border-radius: 18px; }
+.proposal-inmersiva .upcoming-content h3 { font-weight: 750; letter-spacing: -.05em; }
+.proposal-inmersiva .promotions-section { border-radius: 22px; }
+.proposal-inmersiva .promotion-content h2 { font-weight: 700; line-height: 1.15; letter-spacing: -.04em; }
+.proposal-inmersiva .decorative-ticket { background: var(--gold); color: #231f20; border: 0; border-radius: 12px; transform: rotate(9deg); }
+.proposal-inmersiva .ticket-orbit { display: none; }
+.proposal-inmersiva .cinema-intro h2 { font-weight: 750; line-height: 1.07; letter-spacing: -.055em; }
+.proposal-inmersiva .detail-hero h1 { font-weight: 800; letter-spacing: -.06em; }
+.proposal-inmersiva .detail-poster img { border-radius: 16px; }
+.proposal-inmersiva .booking-dialog { border-radius: 20px; }
+@media(max-width: 1000px) {
+  .proposal-inmersiva .movie-card { grid-template-columns: 40% 1fr; }
+  .proposal-inmersiva .movie-card-info { padding: 18px; }
+  .proposal-inmersiva .poster-link { min-height: 280px; }
+}
+@media(max-width: 800px) {
+  .proposal-inmersiva .art-hero { margin: 0; padding-bottom: 0; min-height: 900px; }
+  .proposal-inmersiva .art-copy { padding: 35px 22px 0; }
+  .proposal-inmersiva .art-copy h1 { font-size: clamp(57px,11vw,86px); }
+  .proposal-inmersiva .art-image { inset: 480px 22px 25px; border-radius: 70px 8px 8px 8px; }
+  .proposal-inmersiva .art-image img { object-position: center; }
+  .proposal-inmersiva .art-feature { left: 38px; right: 38px; bottom: 42px; width: auto; }
+  .proposal-inmersiva .art-location { margin-inline: 22px; }
+  .proposal-inmersiva .movie-grid { grid-template-columns: 1fr; }
+  .proposal-inmersiva .movie-card { grid-template-columns: 40% 1fr; }
+  .proposal-inmersiva .poster-link { min-height: 250px; }
+  .proposal-inmersiva .movie-card h3 { font-size: 23px; }
+  .proposal-inmersiva .screening-list { grid-template-columns: 1fr; }
+  .proposal-inmersiva .catalog-toolbar { padding: 10px; }
+  .proposal-inmersiva .genre-filter { font-size: 10px; padding-inline: 12px; }
+  .proposal-inmersiva .search-field { margin-top: 8px; }
+}
+/* C — warm paper, a restrained red accent, editorial spacing and fine rules. */
+.proposal-minimalista { --base: #fff9ef; --surface: #f0e9de; --ink: #231f20; --gold: #b50926; --muted: #655d58; --line: #231f202b; --heading: var(--font-inter), sans-serif; color-scheme: light; }
+.proposal-minimalista .button-gold { color: #fff9ef; }
+.proposal-minimalista .button-gold:hover { background: #231f20; color: #fff9ef; }
+.proposal-minimalista .proposal-notice { background: #eee7dc; }
+.proposal-minimalista .proposal-header { border: 0; padding-block: 18px; }
+.proposal-minimalista .art-hero { display: grid; grid-template-columns: 1fr 1fr; min-height: 620px; margin: 25px 4% 0; padding-bottom: 95px; gap: 40px; overflow: visible; }
+.proposal-minimalista .art-copy { grid-column: 1; grid-row: 1; width: 100%; padding: 48px 0 30px; }
+.proposal-minimalista .art-copy h1 { font-size: clamp(40px,4.2vw,62px); font-weight: 450; letter-spacing: -.055em; line-height: 1.25; margin-block: 28px; }
+.proposal-minimalista .art-copy h1 em { font-family: 'Fenix Editorial',Georgia,serif; font-size: .88em; font-weight: 400; letter-spacing: -.055em; }
+.proposal-minimalista .art-image { position: relative; grid-column: 2; grid-row: 1; inset: auto; z-index: 0; min-height: 440px; margin-top: 18px; }
+.proposal-minimalista .art-image img { object-position: 62% center; }
+.proposal-minimalista .art-image::after { background: linear-gradient(0deg,#0005,transparent 30%); }
+.proposal-minimalista .art-image-caption { top: auto; bottom: 20px; left: 22px; right: auto; font-size: 8px; }
+.proposal-minimalista .art-description { max-width: 350px; font-size: 14px; }
+.proposal-minimalista .art-feature { position: absolute; left: calc(50% + 20px); right: 0; bottom: 20px; width: auto; border: 0; padding: 0; color: var(--ink); }
+.proposal-minimalista .art-feature > span { display: none; }
+.proposal-minimalista .art-feature > a { margin-block: 7px; }
+.proposal-minimalista .art-feature strong { font-size: 19px; font-weight: 550; }
+.proposal-minimalista .art-feature p { color: var(--muted); font-size: 10px; }
+.proposal-minimalista .art-location { margin-inline: 4%; padding-inline: 0; }
+.proposal-minimalista .art-location > span:nth-child(2) { font-size: 13px; }
+.proposal-minimalista .section-heading h2 { font-weight: 450; font-size: clamp(34px,3.3vw,46px); letter-spacing: -.055em; }
+.proposal-minimalista .catalog-toolbar { margin-bottom: 38px; }
+.proposal-minimalista .movie-grid { gap: 35px; }
+.proposal-minimalista .poster-topline { opacity: 0; transition: opacity .2s; }
+.proposal-minimalista .poster-link:hover .poster-topline,.proposal-minimalista .poster-link:focus-visible .poster-topline { opacity: 1; }
+.proposal-minimalista .poster-link { border-radius: 0; }
+.proposal-minimalista .movie-card h3 { font-size: 20px; font-weight: 550; letter-spacing: -.035em; }
+.proposal-minimalista .movie-card-info { padding-top: 20px; }
+.proposal-minimalista .card-action { border-top: 0; padding-block: 13px; color: var(--ink); }
+.proposal-minimalista .card-action:hover { color: var(--gold); background: transparent; }
+.proposal-minimalista .schedule-section { background: var(--base); border-block: 1px solid var(--line); }
+.proposal-minimalista .date-button { border-width: 0 0 2px; height: 80px; }
+.proposal-minimalista .date-button.selected { background: transparent; color: var(--gold); border-color: var(--gold); }
+.proposal-minimalista .date-button strong { font-weight: 550; }
+.proposal-minimalista .screening-movie h3 { font-size: 19px; font-weight: 550; letter-spacing: -.03em; }
+.proposal-minimalista .screening-movie img { width: 60px; height: 85px; }
+.proposal-minimalista .time-button { border-color: var(--line); color: var(--ink); }
+.proposal-minimalista .time-button:hover { background: var(--ink); color: var(--base); border-color: var(--ink); }
+.proposal-minimalista .genre-filter:hover { color: var(--ink); }
+.proposal-minimalista .upcoming-card { aspect-ratio: 1.65; }
+.proposal-minimalista .upcoming-content h3 { font-weight: 500; letter-spacing: -.04em; }
+.proposal-minimalista .promotions-section { border: 0; padding: 28px; grid-template-columns: 1fr 1.8fr; }
+.proposal-minimalista .promotion-visual { border-right: 1px solid var(--line); }
+.proposal-minimalista .decorative-ticket { background: var(--base); border: 1px solid #231f2040; color: var(--gold); transform: rotate(-4deg); box-shadow: none; }
+.proposal-minimalista .ticket-orbit { display: none; }
+.proposal-minimalista .promotion-content h2 { font-weight: 450; letter-spacing: -.04em; }
+.proposal-minimalista .cinema-intro h2 { font-weight: 450; letter-spacing: -.05em; }
+.proposal-minimalista .address-block h3 { color: var(--ink); font-size: 22px; }
+.proposal-minimalista .detail-shade { background: linear-gradient(0deg,#231f20ec,transparent),linear-gradient(90deg,#231f2090,transparent); }
+.proposal-minimalista .detail-hero .eyebrow { color: #fff9ef; }
+.proposal-minimalista .detail-hero .back-link { color: #fff9ef; }
+.proposal-minimalista .detail-hero h1 { font-weight: 500; letter-spacing: -.05em; }
+.proposal-minimalista .film-facts dt { color: var(--muted); }
+.proposal-minimalista .film-description h2 { font-weight: 500; }
+.proposal-minimalista .booking-dialog { background: var(--base); }
+.proposal-minimalista .dialog-back:hover { color: var(--gold); }
+.proposal-minimalista .prototype-page > p,.proposal-minimalista .prototype-page li { color: var(--muted); }
+.proposal-minimalista .prototype-page h1,.proposal-minimalista .prototype-page h2 { color: var(--ink); }
+/* Color mode is local to C; image overlays keep their own light foreground. */
+.proposal-minimalista { --control-line: #84796d; --action-bg: #b50926; --action-text: #fff9ef; --action-hover: #6f1730; --action-hover-text: #fff9ef; }
+.proposal-minimalista[data-color-mode="dark"] { --base: #191718; --surface: #272325; --ink: #fff9ef; --gold: #c79a52; --muted: #c5bbb5; --line: #fff9ef33; --control-line: #93858a; --action-bg: #b50926; --action-text: #fff9ef; --action-hover: #6f1730; --action-hover-text: #fff9ef; color-scheme: dark; }
+.proposal-minimalista .proposal-notice { background: var(--surface); align-items: center; gap: 12px; padding-block: 6px; }
+.proposal-minimalista .color-mode-selector { display: inline-flex; flex-shrink: 0; gap: 2px; border: 1px solid var(--control-line); padding: 2px; border-radius: 5px; }
+.proposal-minimalista .color-mode-selector button { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 44px; min-width: 76px; padding: 8px 10px; background: transparent; border: 1px solid transparent; border-radius: 3px; color: var(--ink); font-size: 12px; letter-spacing: 0; }
+.proposal-minimalista .color-mode-selector button[aria-pressed="true"] { background: var(--ink); color: var(--base); font-weight: 650; }
+.proposal-minimalista .color-mode-selector button:hover { border-color: var(--gold); }
+.proposal-minimalista .button-gold { background: var(--action-bg); color: var(--action-text); }
+.proposal-minimalista .button-gold:hover { background: var(--action-hover); color: var(--action-hover-text); }
+.proposal-minimalista .button-outline,.proposal-minimalista .movie-select select,.proposal-minimalista .time-button { border-color: var(--control-line); }
+.proposal-minimalista .button-outline:hover { background: var(--surface); color: var(--ink); border-color: var(--gold); }
+.proposal-minimalista .date-button { border-color: var(--control-line); }
+.proposal-minimalista .date-button.selected { border-color: var(--gold); }
+.proposal-minimalista .decorative-ticket { border-color: var(--control-line); }
+.proposal-minimalista .search-field input::placeholder { color: var(--muted); opacity: 1; }
+.proposal-minimalista .art-image-caption { background: #191718eb; color: #fff9ef; padding: 7px 9px; }
+.proposal-minimalista .film-disclaimer,.proposal-minimalista .promotion-note { color: var(--muted); }
+.proposal-minimalista ::selection { background: var(--gold); color: var(--base); }
+@media(max-width: 800px) { .proposal-minimalista .proposal-notice > span { display: none; } }
+@media(max-width: 500px) { .proposal-minimalista .proposal-notice { justify-content: space-between; letter-spacing: .04em; } }
+@media(max-width: 1000px) {
+  .proposal-minimalista .art-hero { gap: 24px; }
+  .proposal-minimalista .art-copy h1 { font-size: 39px; }
+  .proposal-minimalista .art-actions { gap: 16px; flex-wrap: wrap; }
+  .proposal-minimalista .movie-grid { gap: 28px 20px; }
+}
+@media(max-width: 800px) {
+  .proposal-minimalista .art-hero { display: flex; flex-direction: column; margin: 0 22px; padding-bottom: 0; gap: 0; min-height: 0; }
+  .proposal-minimalista .art-copy { padding: 30px 0 36px; order: -1; }
+  .proposal-minimalista .art-copy h1 { font-size: clamp(36px,6vw,48px); line-height: 1.35; }
+  .proposal-minimalista .art-image { min-height: 330px; margin: 0; }
+  .proposal-minimalista .art-image-caption { display: block; font-size: 7px; }
+  .proposal-minimalista .art-feature { position: static; padding: 18px 0 30px; }
+  .proposal-minimalista .art-feature strong { font-size: 18px; }
+  .proposal-minimalista .art-location { margin-inline: 22px; }
+  .proposal-minimalista .promotions-section { padding: 0; grid-template-columns: 1fr; }
+  .proposal-minimalista .promotion-visual { border: 0; }
+  .proposal-minimalista .movie-card h3 { font-size: 18px; }
+  .proposal-minimalista .screening-format,.proposal-minimalista .screening-times { margin-left: 78px; }
+  .proposal-minimalista .time-button { min-width: 0; gap: 12px; }
+}
+/* Approved identity: red for actions, wine for depth, matte gold for readable
+   small accents on dark surfaces. Never lighten the red into pink. */
+.proposal { --brand-red: #b50926; --brand-wine: #6f1730; --brand-ivory: #fff9ef; }
+.proposal .button-gold { background: var(--brand-red); color: var(--brand-ivory); }
+.proposal .button-gold:hover { background: var(--brand-wine); color: var(--brand-ivory); }
+.proposal-premium .date-button.selected,
+.proposal-inmersiva .date-button.selected,
+.proposal-inmersiva .genre-filter.selected { background: var(--brand-red); color: var(--brand-ivory); border-color: var(--brand-red); }
+.proposal-inmersiva .proposal-notice { border-top-color: var(--brand-red); }
+.proposal-inmersiva .art-copy h1 span { color: var(--brand-ivory); background: var(--brand-red); padding-inline: .07em; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.proposal-inmersiva .decorative-ticket { background: var(--brand-red); color: var(--brand-ivory); }
+.proposal-inmersiva .genre-filter.selected > span { background: var(--brand-wine); color: var(--brand-ivory); }
+.proposal-premium .promotions-section { background: #351c25; }
+.proposal-premium .time-button:hover,
+.proposal-inmersiva .time-button:hover { background: var(--brand-red); color: var(--brand-ivory); border-color: var(--brand-red); }
+.proposal-minimalista[data-color-mode="dark"] .art-copy h1 em { color: var(--brand-ivory); text-decoration: underline; text-decoration-color: var(--brand-red); text-decoration-thickness: 3px; text-underline-offset: .15em; }
+.proposal-minimalista[data-color-mode="dark"] .date-button.selected { background: var(--brand-red); color: var(--brand-ivory); border-color: var(--gold); }
+.proposal-minimalista .time-button:hover { background: var(--brand-red); color: var(--brand-ivory); border-color: var(--brand-red); }
+.proposal ::selection { background: var(--brand-red); color: var(--brand-ivory); }
+@media(prefers-reduced-motion: reduce) { .proposal *, .proposal *::before, .proposal *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }

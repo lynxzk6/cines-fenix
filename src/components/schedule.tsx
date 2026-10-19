@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/proposals/variant-link";
 import { CalendarDays, ChevronDown, ArrowUpRight, Info } from "lucide-react";
 import { movies, showingMovies } from "@/data/movies";
 import { getDemoScreenings } from "@/data/screenings";

@@ -83,3 +83,8 @@ El detalle de las comprobaciones y sus límites está en `docs/VALIDACION.md`.
 La configuración de Sites está en `.openai/hosting.json`. `npm run build:share` genera `out/` con el inicio, las seis fichas, la página informativa, estilos, fuentes e imágenes. Esa salida se puede servir como archivos estáticos: no requiere mantener esta computadora encendida. La exportación conserva filtros, fechas y diálogos; las imágenes se sirven como archivos locales sin depender de un optimizador de Next en el servidor.
 
 El aviso de demostración y `noindex, nofollow` se mantienen en la versión compartida. Cambiar el código local no cambia automáticamente la versión publicada: hay que compilar y publicar una nueva versión mediante Sites.
+
+## Comparación de propuestas visuales
+
+Ejecutar `npm run dev -- --port 3001` y abrir http://127.0.0.1:3001/comparar/ para alternar entre Original, Premium, Inmersiva y Minimalista. Ver [estado, arquitectura y validación](docs/propuestas/ESTADO.md). El sitio publicado original no se actualizó.
+

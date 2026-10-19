@@ -1,0 +1,128 @@
+[
+  {
+    "design": "premium",
+    "logoWidth": 240,
+    "overflow": false,
+    "scrollWidth": 360,
+    "width": 375
+  },
+  {
+    "design": "premium",
+    "logoWidth": 240,
+    "overflow": false,
+    "scrollWidth": 375,
+    "width": 390
+  },
+  {
+    "design": "premium",
+    "logoWidth": 240,
+    "overflow": false,
+    "scrollWidth": 753,
+    "width": 768
+  },
+  {
+    "design": "premium",
+    "logoWidth": 240,
+    "overflow": false,
+    "scrollWidth": 1009,
+    "width": 1024
+  },
+  {
+    "design": "premium",
+    "logoWidth": 240,
+    "overflow": false,
+    "scrollWidth": 1425,
+    "width": 1440
+  },
+  {
+    "design": "premium",
+    "logoWidth": 240,
+    "overflow": false,
+    "scrollWidth": 1905,
+    "width": 1920
+  },
+  {
+    "design": "inmersiva",
+    "logoWidth": 240,
+    "overflow": false,
+    "scrollWidth": 360,
+    "width": 375
+  },
+  {
+    "design": "inmersiva",
+    "logoWidth": 240,
+    "overflow": false,
+    "scrollWidth": 375,
+    "width": 390
+  },
+  {
+    "design": "inmersiva",
+    "logoWidth": 240,
+    "overflow": false,
+    "scrollWidth": 753,
+    "width": 768
+  },
+  {
+    "design": "inmersiva",
+    "logoWidth": 240,
+    "overflow": false,
+    "scrollWidth": 1009,
+    "width": 1024
+  },
+  {
+    "design": "inmersiva",
+    "logoWidth": 240,
+    "overflow": false,
+    "scrollWidth": 1425,
+    "width": 1440
+  },
+  {
+    "design": "inmersiva",
+    "logoWidth": 240,
+    "overflow": false,
+    "scrollWidth": 1905,
+    "width": 1920
+  },
+  {
+    "design": "minimalista",
+    "logoWidth": 240,
+    "overflow": false,
+    "scrollWidth": 360,
+    "width": 375
+  },
+  {
+    "design": "minimalista",
+    "logoWidth": 240,
+    "overflow": false,
+    "scrollWidth": 375,
+    "width": 390
+  },
+  {
+    "design": "minimalista",
+    "logoWidth": 240,
+    "overflow": false,
+    "scrollWidth": 753,
+    "width": 768
+  },
+  {
+    "design": "minimalista",
+    "logoWidth": 240,
+    "overflow": false,
+    "scrollWidth": 1009,
+    "width": 1024
+  },
+  {
+    "design": "minimalista",
+    "logoWidth": 240,
+    "overflow": false,
+    "scrollWidth": 1425,
+    "width": 1440
+  },
+  {
+    "design": "minimalista",
+    "logoWidth": 240,
+    "overflow": false,
+    "scrollWidth": 1905,
+    "width": 1920
+  }
+]

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/proposals/variant-link";
 import { ArrowLeft } from "lucide-react";
 
 export const metadata: Metadata = { title: "Acerca del prototipo" };

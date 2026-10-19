@@ -1,0 +1,347 @@
+{
+  "version": "1.0",
+  "svg": [
+    {
+      "file": "fenix-compacto-blanco.svg",
+      "paths": 14,
+      "raster_images": 0,
+      "external_dependencies": 0,
+      "live_text": 0,
+      "fills": [
+        "#FFFFFF"
+      ],
+      "rendered": true,
+      "clipped": false
+    },
+    {
+      "file": "fenix-compacto-color.svg",
+      "paths": 14,
+      "raster_images": 0,
+      "external_dependencies": 0,
+      "live_text": 0,
+      "fills": [
+        "#231F20",
+        "#B50926"
+      ],
+      "rendered": true,
+      "clipped": false
+    },
+    {
+      "file": "fenix-compacto-negro.svg",
+      "paths": 14,
+      "raster_images": 0,
+      "external_dependencies": 0,
+      "live_text": 0,
+      "fills": [
+        "#231F20"
+      ],
+      "rendered": true,
+      "clipped": false
+    },
+    {
+      "file": "fenix-compacto-oscuro.svg",
+      "paths": 14,
+      "raster_images": 0,
+      "external_dependencies": 0,
+      "live_text": 0,
+      "fills": [
+        "#FFF9EF"
+      ],
+      "rendered": true,
+      "clipped": false
+    },
+    {
+      "file": "fenix-horizontal-blanco.svg",
+      "paths": 14,
+      "raster_images": 0,
+      "external_dependencies": 0,
+      "live_text": 0,
+      "fills": [
+        "#FFFFFF"
+      ],
+      "rendered": true,
+      "clipped": false
+    },
+    {
+      "file": "fenix-horizontal-color.svg",
+      "paths": 14,
+      "raster_images": 0,
+      "external_dependencies": 0,
+      "live_text": 0,
+      "fills": [
+        "#231F20",
+        "#B50926"
+      ],
+      "rendered": true,
+      "clipped": false
+    },
+    {
+      "file": "fenix-horizontal-negro.svg",
+      "paths": 14,
+      "raster_images": 0,
+      "external_dependencies": 0,
+      "live_text": 0,
+      "fills": [
+        "#231F20"
+      ],
+      "rendered": true,
+      "clipped": false
+    },
+    {
+      "file": "fenix-horizontal-oscuro.svg",
+      "paths": 14,
+      "raster_images": 0,
+      "external_dependencies": 0,
+      "live_text": 0,
+      "fills": [
+        "#FFF9EF"
+      ],
+      "rendered": true,
+      "clipped": false
+    },
+    {
+      "file": "fenix-isotipo-blanco.svg",
+      "paths": 4,
+      "raster_images": 0,
+      "external_dependencies": 0,
+      "live_text": 0,
+      "fills": [
+        "#FFFFFF"
+      ],
+      "rendered": true,
+      "clipped": false
+    },
+    {
+      "file": "fenix-isotipo-color.svg",
+      "paths": 4,
+      "raster_images": 0,
+      "external_dependencies": 0,
+      "live_text": 0,
+      "fills": [
+        "#B50926"
+      ],
+      "rendered": true,
+      "clipped": false
+    },
+    {
+      "file": "fenix-isotipo-micro.svg",
+      "paths": 2,
+      "raster_images": 0,
+      "external_dependencies": 0,
+      "live_text": 0,
+      "fills": [
+        "#B50926"
+      ],
+      "rendered": true,
+      "clipped": false
+    },
+    {
+      "file": "fenix-isotipo-negro.svg",
+      "paths": 4,
+      "raster_images": 0,
+      "external_dependencies": 0,
+      "live_text": 0,
+      "fills": [
+        "#231F20"
+      ],
+      "rendered": true,
+      "clipped": false
+    },
+    {
+      "file": "fenix-isotipo-oscuro.svg",
+      "paths": 4,
+      "raster_images": 0,
+      "external_dependencies": 0,
+      "live_text": 0,
+      "fills": [
+        "#FFF9EF"
+      ],
+      "rendered": true,
+      "clipped": false
+    },
+    {
+      "file": "fenix-principal-blanco.svg",
+      "paths": 14,
+      "raster_images": 0,
+      "external_dependencies": 0,
+      "live_text": 0,
+      "fills": [
+        "#FFFFFF"
+      ],
+      "rendered": true,
+      "clipped": false
+    },
+    {
+      "file": "fenix-principal-color.svg",
+      "paths": 14,
+      "raster_images": 0,
+      "external_dependencies": 0,
+      "live_text": 0,
+      "fills": [
+        "#231F20",
+        "#B50926"
+      ],
+      "rendered": true,
+      "clipped": false
+    },
+    {
+      "file": "fenix-principal-negro.svg",
+      "paths": 14,
+      "raster_images": 0,
+      "external_dependencies": 0,
+      "live_text": 0,
+      "fills": [
+        "#231F20"
+      ],
+      "rendered": true,
+      "clipped": false
+    },
+    {
+      "file": "fenix-principal-oscuro.svg",
+      "paths": 14,
+      "raster_images": 0,
+      "external_dependencies": 0,
+      "live_text": 0,
+      "fills": [
+        "#FFF9EF"
+      ],
+      "rendered": true,
+      "clipped": false
+    }
+  ],
+  "editable": [
+    {
+      "file": "fenix-compacto-texto-editable.svg",
+      "text": [
+        "CINES",
+        "Fénix"
+      ]
+    },
+    {
+      "file": "fenix-horizontal-texto-editable.svg",
+      "text": [
+        "CINES",
+        "Fénix"
+      ]
+    },
+    {
+      "file": "fenix-isotipo-texto-editable.svg",
+      "text": []
+    },
+    {
+      "file": "fenix-principal-texto-editable.svg",
+      "text": [
+        "CINES",
+        "Fénix"
+      ]
+    }
+  ],
+  "comparison": [
+    {
+      "layout": "principal",
+      "mean_absolute_channel_difference_0_255": 0.7151
+    },
+    {
+      "layout": "horizontal",
+      "mean_absolute_channel_difference_0_255": 0.684
+    },
+    {
+      "layout": "compacto",
+      "mean_absolute_channel_difference_0_255": 0.5568
+    },
+    {
+      "layout": "isotipo",
+      "mean_absolute_channel_difference_0_255": 0.0
+    }
+  ],
+  "pdf": {
+    "pages": 8,
+    "vector_artwork": true,
+    "pages_inspected": [
+      {
+        "page": 1,
+        "images": 0,
+        "vector_paths": 18,
+        "text_chars": 653
+      },
+      {
+        "page": 2,
+        "images": 0,
+        "vector_paths": 53,
+        "text_chars": 516
+      },
+      {
+        "page": 3,
+        "images": 0,
+        "vector_paths": 23,
+        "text_chars": 844
+      },
+      {
+        "page": 4,
+        "images": 0,
+        "vector_paths": 11,
+        "text_chars": 810
+      },
+      {
+        "page": 5,
+        "images": 0,
+        "vector_paths": 6,
+        "text_chars": 1297
+      },
+      {
+        "page": 6,
+        "images": 0,
+        "vector_paths": 45,
+        "text_chars": 1126
+      },
+      {
+        "page": 7,
+        "images": 0,
+        "vector_paths": 36,
+        "text_chars": 982
+      },
+      {
+        "page": 8,
+        "images": 0,
+        "vector_paths": 13,
+        "text_chars": 1538
+      }
+    ]
+  },
+  "errors": [],
+  "favicon": {
+    "ico_sizes": [
+      [
+        16,
+        16
+      ],
+      [
+        32,
+        32
+      ],
+      [
+        48,
+        48
+      ]
+    ],
+    "png_sizes": [
+      16,
+      32,
+      48,
+      64,
+      192,
+      512
+    ],
+    "apple_touch_icon": 180
+  },
+  "prototype": {
+    "checked_files": 35,
+    "modified_files": []
+  },
+  "status": "PASS",
+  "limits": [
+    "No se realizó prueba física de impresión.",
+    "Los mínimos son recomendaciones para soportes limpios; ajustar a técnica y distancia.",
+    "Originales con texto requieren fuentes variables incluidas."
+  ]
+}

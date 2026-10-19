@@ -1,0 +1,114 @@
+[
+  {
+    "file": "svg/fenix-principal-color.svg",
+    "layout": "principal",
+    "theme": "color",
+    "width": 440,
+    "height": 485
+  },
+  {
+    "file": "svg/fenix-principal-oscuro.svg",
+    "layout": "principal",
+    "theme": "oscuro",
+    "width": 440,
+    "height": 485
+  },
+  {
+    "file": "svg/fenix-principal-negro.svg",
+    "layout": "principal",
+    "theme": "negro",
+    "width": 440,
+    "height": 485
+  },
+  {
+    "file": "svg/fenix-principal-blanco.svg",
+    "layout": "principal",
+    "theme": "blanco",
+    "width": 440,
+    "height": 485
+  },
+  {
+    "file": "svg/fenix-horizontal-color.svg",
+    "layout": "horizontal",
+    "theme": "color",
+    "width": 920,
+    "height": 330
+  },
+  {
+    "file": "svg/fenix-horizontal-oscuro.svg",
+    "layout": "horizontal",
+    "theme": "oscuro",
+    "width": 920,
+    "height": 330
+  },
+  {
+    "file": "svg/fenix-horizontal-negro.svg",
+    "layout": "horizontal",
+    "theme": "negro",
+    "width": 920,
+    "height": 330
+  },
+  {
+    "file": "svg/fenix-horizontal-blanco.svg",
+    "layout": "horizontal",
+    "theme": "blanco",
+    "width": 920,
+    "height": 330
+  },
+  {
+    "file": "svg/fenix-compacto-color.svg",
+    "layout": "compacto",
+    "theme": "color",
+    "width": 320,
+    "height": 400
+  },
+  {
+    "file": "svg/fenix-compacto-oscuro.svg",
+    "layout": "compacto",
+    "theme": "oscuro",
+    "width": 320,
+    "height": 400
+  },
+  {
+    "file": "svg/fenix-compacto-negro.svg",
+    "layout": "compacto",
+    "theme": "negro",
+    "width": 320,
+    "height": 400
+  },
+  {
+    "file": "svg/fenix-compacto-blanco.svg",
+    "layout": "compacto",
+    "theme": "blanco",
+    "width": 320,
+    "height": 400
+  },
+  {
+    "file": "svg/fenix-isotipo-color.svg",
+    "layout": "isotipo",
+    "theme": "color",
+    "width": 280,
+    "height": 340
+  },
+  {
+    "file": "svg/fenix-isotipo-oscuro.svg",
+    "layout": "isotipo",
+    "theme": "oscuro",
+    "width": 280,
+    "height": 340
+  },
+  {
+    "file": "svg/fenix-isotipo-negro.svg",
+    "layout": "isotipo",
+    "theme": "negro",
+    "width": 280,
+    "height": 340
+  },
+  {
+    "file": "svg/fenix-isotipo-blanco.svg",
+    "layout": "isotipo",
+    "theme": "blanco",
+    "width": 280,
+    "height": 340
+  }
+]

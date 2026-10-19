@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
-import { Header } from "@/components/header";
-import { Footer } from "@/components/footer";
+import { SiteShell } from "@/components/proposals/shell";
 import "./globals.css";
+import "../components/proposals/proposals.css";
 
 const inter = localFont({
   src: "../../node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2",
@@ -23,5 +23,5 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="es-AR" data-scroll-behavior="smooth" className={`${inter.variable} ${cormorant.variable}`}><body><Header /><main id="contenido">{children}</main><Footer /></body></html>;
+  return <html lang="es-AR" data-scroll-behavior="smooth" className={`${inter.variable} ${cormorant.variable}`}><body><SiteShell>{children}</SiteShell></body></html>;
 }
